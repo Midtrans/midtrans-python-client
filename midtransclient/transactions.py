@@ -112,6 +112,7 @@ class Transactions:
             'get',
             self.parent.api_config.server_key,
             api_url,
+            dict(),
             self.parent.api_config.custom_headers,
             self.parent.api_config.proxies)
         return response_dict
